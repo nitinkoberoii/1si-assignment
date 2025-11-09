@@ -1,7 +1,7 @@
-import "dotenv/config";
 import express from "express";
 import cors from "cors";
 import morgan from "morgan";
+import "dotenv/config";
 import { connectDB } from "./db/connect.js";
 import productRoutes from "./routes/products.routes.js";
 import { notFound } from "./middlewares/notFound.js";
@@ -12,19 +12,19 @@ app.use(cors());
 app.use(express.json());
 app.use(morgan("dev"));
 
-app.get("/health", (req, res) => {
-  res.json({ ok: true, env: process.env.NODE_ENV || "dev" });
-});
-
+app.get("/", (req, res) => res.send("Backend API running ✅"));
 app.use("/api/products", productRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
 
-const PORT = process.env.PORT || 5000;
-connectDB(process.env.MONGO_URI)
-  .then(() => app.listen(PORT, () => console.log(`🚀 Server on: ${PORT}`)))
-  .catch((e) => {
-    console.error("DB connect failed", e);
-    process.exit(1);
+export default app;
+
+if (process.env.NODE_ENV !== "production") {
+  const PORT = process.env.PORT || 4000;
+  connectDB(process.env.MONGO_URI).then(() => {
+    app.listen(PORT, () =>
+      console.log(`🚀 Local backend running on port ${PORT}`)
+    );
   });
+}
