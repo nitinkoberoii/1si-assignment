@@ -1,0 +1,400 @@
+export const products = [
+  {
+    name: "Apple iPhone 15 Pro",
+    slug: "iphone-15-pro",
+    image:
+      "https://www.designinfo.in/wp-content/uploads/2023/12/Apple-iPhone-15-Pro-Max-256GB-Natural-Titanium-1.webp",
+    brand: "Apple",
+    description: "A17 Pro chip, Titanium design.",
+    variants: [
+      { storage: "128GB", color: "Black", mrp: 140000, price: 132000 },
+      { storage: "256GB", color: "Silver", mrp: 155000, price: 145000 },
+    ],
+  },
+  {
+    name: "Samsung Galaxy S24 Ultra",
+    slug: "samsung-s24-ultra",
+    image:
+      "https://s7d1.scene7.com/is/image/dmqualcommprod/galaxy-s24ultra-titaniumgray-device-spen-front",
+    brand: "Samsung",
+    description: "Epic camera. Galaxy AI features.",
+    variants: [
+      { storage: "256GB", color: "Graphite", mrp: 150000, price: 142000 },
+      { storage: "512GB", color: "Titanium Gray", mrp: 165000, price: 156000 },
+    ],
+  },
+  {
+    name: "OnePlus 12",
+    slug: "oneplus-12",
+    image:
+      "https://image01-in.oneplus.net/media/202407/04/41900be750fcc2707894c7eb516d1ce8.png",
+    brand: "OnePlus",
+    description: "Snapdragon 8 Gen 3. Fluid AMOLED.",
+    variants: [
+      { storage: "256GB", color: "Green", mrp: 70000, price: 65999 },
+      { storage: "512GB", color: "Black", mrp: 80000, price: 75999 },
+    ],
+  },
+];
+
+export const emiPlans = [
+  // ==========================================================
+  // iPhone 15 Pro - 128GB Variant
+  // ==========================================================
+  {
+    productSlug: "iphone-15-pro",
+    variantKey: "128GB",
+    monthlyPayment: 44967,
+    tenure: 3,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹7,500",
+  },
+  {
+    productSlug: "iphone-15-pro",
+    variantKey: "128GB",
+    monthlyPayment: 22483,
+    tenure: 6,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹7,500",
+  },
+  {
+    productSlug: "iphone-15-pro",
+    variantKey: "128GB",
+    monthlyPayment: 11242,
+    tenure: 12,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹7,500",
+  },
+  {
+    productSlug: "iphone-15-pro",
+    variantKey: "128GB",
+    monthlyPayment: 5621,
+    tenure: 24,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹7,500",
+  },
+  {
+    productSlug: "iphone-15-pro",
+    variantKey: "128GB",
+    monthlyPayment: 4297,
+    tenure: 36,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹7,500",
+  },
+  {
+    productSlug: "iphone-15-pro",
+    variantKey: "128GB",
+    monthlyPayment: 3385,
+    tenure: 48,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹7,500",
+  },
+  {
+    productSlug: "iphone-15-pro",
+    variantKey: "128GB",
+    monthlyPayment: 2842,
+    tenure: 60,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹7,500",
+  },
+
+  // ==========================================================
+  // iPhone 15 Pro - 256GB Variant
+  // ==========================================================
+  {
+    productSlug: "iphone-15-pro",
+    variantKey: "256GB",
+    monthlyPayment: 49967,
+    tenure: 3,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹7,500",
+  },
+  {
+    productSlug: "iphone-15-pro",
+    variantKey: "256GB",
+    monthlyPayment: 24983,
+    tenure: 6,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹7,500",
+  },
+  {
+    productSlug: "iphone-15-pro",
+    variantKey: "256GB",
+    monthlyPayment: 12442,
+    tenure: 12,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹7,500",
+  },
+  {
+    productSlug: "iphone-15-pro",
+    variantKey: "256GB",
+    monthlyPayment: 6211,
+    tenure: 24,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹7,500",
+  },
+  {
+    productSlug: "iphone-15-pro",
+    variantKey: "256GB",
+    monthlyPayment: 4670,
+    tenure: 36,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹7,500",
+  },
+  {
+    productSlug: "iphone-15-pro",
+    variantKey: "256GB",
+    monthlyPayment: 3650,
+    tenure: 48,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹7,500",
+  },
+  {
+    productSlug: "iphone-15-pro",
+    variantKey: "256GB",
+    monthlyPayment: 3090,
+    tenure: 60,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹7,500",
+  },
+
+  // ==========================================================
+  // Samsung S24 Ultra - 256GB Variant
+  // ==========================================================
+  {
+    productSlug: "samsung-s24-ultra",
+    variantKey: "256GB",
+    monthlyPayment: 50100,
+    tenure: 3,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹6,000",
+  },
+  {
+    productSlug: "samsung-s24-ultra",
+    variantKey: "256GB",
+    monthlyPayment: 25300,
+    tenure: 6,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹6,000",
+  },
+  {
+    productSlug: "samsung-s24-ultra",
+    variantKey: "256GB",
+    monthlyPayment: 12600,
+    tenure: 12,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹6,000",
+  },
+  {
+    productSlug: "samsung-s24-ultra",
+    variantKey: "256GB",
+    monthlyPayment: 6400,
+    tenure: 24,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹6,000",
+  },
+  {
+    productSlug: "samsung-s24-ultra",
+    variantKey: "256GB",
+    monthlyPayment: 4850,
+    tenure: 36,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹6,000",
+  },
+  {
+    productSlug: "samsung-s24-ultra",
+    variantKey: "256GB",
+    monthlyPayment: 3980,
+    tenure: 48,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹6,000",
+  },
+  {
+    productSlug: "samsung-s24-ultra",
+    variantKey: "256GB",
+    monthlyPayment: 3120,
+    tenure: 60,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹6,000",
+  },
+
+  // ==========================================================
+  // Samsung S24 Ultra - 512GB Variant
+  // ==========================================================
+  {
+    productSlug: "samsung-s24-ultra",
+    variantKey: "512GB",
+    monthlyPayment: 55100,
+    tenure: 3,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹6,000",
+  },
+  {
+    productSlug: "samsung-s24-ultra",
+    variantKey: "512GB",
+    monthlyPayment: 27900,
+    tenure: 6,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹6,000",
+  },
+  {
+    productSlug: "samsung-s24-ultra",
+    variantKey: "512GB",
+    monthlyPayment: 13900,
+    tenure: 12,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹6,000",
+  },
+  {
+    productSlug: "samsung-s24-ultra",
+    variantKey: "512GB",
+    monthlyPayment: 7000,
+    tenure: 24,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹6,000",
+  },
+  {
+    productSlug: "samsung-s24-ultra",
+    variantKey: "512GB",
+    monthlyPayment: 5250,
+    tenure: 36,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹6,000",
+  },
+  {
+    productSlug: "samsung-s24-ultra",
+    variantKey: "512GB",
+    monthlyPayment: 4390,
+    tenure: 48,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹6,000",
+  },
+  {
+    productSlug: "samsung-s24-ultra",
+    variantKey: "512GB",
+    monthlyPayment: 3440,
+    tenure: 60,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹6,000",
+  },
+
+  // ==========================================================
+  // OnePlus 12 - 256GB Variant
+  // ==========================================================
+  {
+    productSlug: "oneplus-12",
+    variantKey: "256GB",
+    monthlyPayment: 18500,
+    tenure: 3,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹3,000",
+  },
+  {
+    productSlug: "oneplus-12",
+    variantKey: "256GB",
+    monthlyPayment: 9300,
+    tenure: 6,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹3,000",
+  },
+  {
+    productSlug: "oneplus-12",
+    variantKey: "256GB",
+    monthlyPayment: 4650,
+    tenure: 12,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹3,000",
+  },
+  {
+    productSlug: "oneplus-12",
+    variantKey: "256GB",
+    monthlyPayment: 2470,
+    tenure: 24,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹3,000",
+  },
+  {
+    productSlug: "oneplus-12",
+    variantKey: "256GB",
+    monthlyPayment: 1890,
+    tenure: 36,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹3,000",
+  },
+  {
+    productSlug: "oneplus-12",
+    variantKey: "256GB",
+    monthlyPayment: 1520,
+    tenure: 48,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹3,000",
+  },
+  {
+    productSlug: "oneplus-12",
+    variantKey: "256GB",
+    monthlyPayment: 1200,
+    tenure: 60,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹3,000",
+  },
+
+  // ==========================================================
+  // OnePlus 12 - 512GB Variant
+  // ==========================================================
+  {
+    productSlug: "oneplus-12",
+    variantKey: "512GB",
+    monthlyPayment: 21000,
+    tenure: 3,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹3,000",
+  },
+  {
+    productSlug: "oneplus-12",
+    variantKey: "512GB",
+    monthlyPayment: 10600,
+    tenure: 6,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹3,000",
+  },
+  {
+    productSlug: "oneplus-12",
+    variantKey: "512GB",
+    monthlyPayment: 5300,
+    tenure: 12,
+    interestRate: 0,
+    cashback: "Additional cashback of ₹3,000",
+  },
+  {
+    productSlug: "oneplus-12",
+    variantKey: "512GB",
+    monthlyPayment: 2800,
+    tenure: 24,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹3,000",
+  },
+  {
+    productSlug: "oneplus-12",
+    variantKey: "512GB",
+    monthlyPayment: 2140,
+    tenure: 36,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹3,000",
+  },
+  {
+    productSlug: "oneplus-12",
+    variantKey: "512GB",
+    monthlyPayment: 1720,
+    tenure: 48,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹3,000",
+  },
+  {
+    productSlug: "oneplus-12",
+    variantKey: "512GB",
+    monthlyPayment: 1380,
+    tenure: 60,
+    interestRate: 10.5,
+    cashback: "Additional cashback of ₹3,000",
+  },
+];
